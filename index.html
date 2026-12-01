@@ -3907,6 +3907,133 @@ body.ivory-mode .tag-launch { color: #1D4ED8; background: #DBEAFE; }
   }
 }
 
+
+/* =========================================================================
+   V14: MULTI-PAGE SPA VIEWS + ALWAYS-VISIBLE MOBILE BOTTOM NAV (NO HAMBURGER)
+   ========================================================================= */
+section[data-page] {
+  display: none !important;
+  animation: pageViewFade 0.28s ease both;
+}
+section[data-page].page-active {
+  display: block !important;
+}
+section.hero[data-page].page-active {
+  display: flex !important;
+}
+@keyframes pageViewFade {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Give non-home pages clean top clearance below fixed header */
+section[data-page="projects"]:first-of-type,
+section#projects[data-page="projects"],
+section#articles[data-page="articles"],
+section#team[data-page="team"],
+section#contact[data-page="contact"] {
+  padding-top: 124px !important;
+  min-height: 70vh;
+}
+
+/* Desktop Nav Active Pill */
+.nav-links a.active {
+  color: #38BDF8 !important;
+  background: rgba(56, 189, 248, 0.12);
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+body.ivory-mode .nav-links a.active {
+  color: #1D4ED8 !important;
+  background: rgba(37, 99, 235, 0.1);
+}
+.nav-links a {
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: color 0.18s ease, background 0.18s ease;
+}
+
+/* Desktop: Hide Mobile Bottom Nav */
+.mobile-bottom-nav {
+  display: none !important;
+}
+
+/* Mobile / Tablet (<= 960px): Hide top nav-links completely (NO hamburger), show always-visible Bottom Nav Bar */
+@media (max-width: 960px) {
+  #mainNav,
+  .nav-links,
+  #mobileMenuBtn,
+  .nav-toggle {
+    display: none !important;
+  }
+  body {
+    padding-bottom: 76px !important;
+  }
+  .mobile-bottom-nav {
+    display: grid !important;
+    grid-template-columns: repeat(5, 1fr);
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 9500;
+    background: rgba(9, 13, 22, 0.96);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-top: 1px solid rgba(148, 163, 184, 0.18);
+    padding: 6px 4px calc(6px + env(safe-area-inset-bottom, 0px));
+    box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.45);
+  }
+  body.ivory-mode .mobile-bottom-nav {
+    background: rgba(255, 255, 255, 0.97);
+    border-top-color: rgba(15, 23, 42, 0.12);
+    box-shadow: 0 -6px 24px rgba(15, 23, 42, 0.08);
+  }
+  .mbn-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    padding: 6px 2px;
+    text-decoration: none;
+    color: #94A3B8;
+    font-size: 0.7rem;
+    font-weight: 700;
+    border-radius: 10px;
+    position: relative;
+    transition: color 0.18s ease, background 0.18s ease;
+  }
+  body.ivory-mode .mbn-item {
+    color: #64748B;
+  }
+  .mbn-item svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+  }
+  .mbn-item.active {
+    color: #38BDF8;
+    background: rgba(56, 189, 248, 0.1);
+  }
+  body.ivory-mode .mbn-item.active {
+    color: #2563EB;
+    background: rgba(37, 99, 235, 0.08);
+  }
+  .mbn-item.active::before {
+    content: "";
+    position: absolute;
+    top: -6px;
+    width: 24px;
+    height: 3px;
+    border-radius: 0 0 4px 4px;
+    background: #38BDF8;
+  }
+  body.ivory-mode .mbn-item.active::before {
+    background: #2563EB;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -3986,27 +4113,25 @@ body.ivory-mode .tag-launch { color: #1D4ED8; background: #DBEAFE; }
       </div>
     </a>
 
-    <nav class="nav-links" id="mainNav">
-      <a href="#projects" class="nav-link" data-i18n="nav_projects">مسار المشاريع</a>
-      <a href="#articles" class="nav-link" data-i18n="nav_articles">المقالات التقنية</a>
-      <a href="#courses" class="nav-link" data-i18n="nav_courses">الكورسات</a>
-      <a href="#team" class="nav-link" data-i18n="nav_team">الفريق</a>
-      <a href="#contact" class="nav-link" data-i18n="nav_contact">تواصل معنا</a>
-      <a href="#build-log" class="nav-link" data-i18n="nav_about">من نحن</a>
-    </nav>
+          <nav class="nav-links" id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="#home" class="nav-link active" data-page-target="home" data-i18n="nav_home">الرئيسية</a>
+        <a href="#projects" class="nav-link" data-page-target="projects" data-i18n="nav_projects">المشاريع</a>
+        <a href="#articles" class="nav-link" data-page-target="articles" data-i18n="nav_articles">المقالات</a>
+        <a href="#team" class="nav-link" data-page-target="team" data-i18n="nav_team">الفريق</a>
+        <a href="#contact" class="nav-link" data-page-target="contact" data-i18n="nav_contact">تواصل معنا</a>
+      </nav>
 
     <div class="nav-actions">
       <button type="button" class="cmd-trigger-btn" id="cmdPaletteTrigger" aria-label="بحث سريع (Ctrl+K)" title="Ctrl+K"><span data-i18n="cmd_btn_lbl">بحث</span><kbd dir="ltr">Ctrl K</kbd></button>
         <button type="button" class="lang-btn" id="langToggleBtn" aria-label="التبديل إلى اللغة الإنجليزية">EN</button>
       <button type="button" class="mode-btn" id="themeToggleBtn" data-i18n="btn_ivory_mode">الوضع الفاتح</button>
-      <button type="button" class="nav-toggle" id="mobileMenuBtn" aria-label="القائمة" aria-expanded="false" aria-controls="mainNav">☰</button>
-    </div>
+      </div>
   </div>
 </header>
 
 <!-- ================= SPACIOUS INTERACTIVE HERO SECTION ================= -->
 <main id="top">
-  <section class="hero">
+  <section class="hero" data-page="home">
     <div class="container hero-content">
       <div class="hero-pill">AI &amp; CLOUD INNOVATION HOMEPAGE</div>
 
@@ -4055,7 +4180,7 @@ body.ivory-mode .tag-launch { color: #1D4ED8; background: #DBEAFE; }
   </section>
 
   <!-- ================= AT-MIND EARLY ACCESS ================= -->
-  <section id="early-access" class="early-access-section" aria-labelledby="eaTitle">
+  <section id="early-access" data-page="home" class="early-access-section" aria-labelledby="eaTitle">
     <div class="container">
       <!-- LIVE AT-MIND INTERACTIVE SANDBOX -->
       <div class="atmind-sandbox" id="atmindSandbox" aria-label="AT-Mind Interactive Demo">
@@ -4134,7 +4259,7 @@ body.ivory-mode .tag-launch { color: #1D4ED8; background: #DBEAFE; }
   </section>
 
   <!-- ================= CURVED SCROLL PATH PROJECTS SECTION ================= -->
-  <section id="projects">
+  <section id="projects" data-page="projects">
     <div class="container">
       <div class="section-header">
         <h2 data-i18n="proj_heading">المشاريع القادمة والحالية على مسار الابتكار</h2>
@@ -4425,7 +4550,7 @@ body.ivory-mode .tag-launch { color: #1D4ED8; background: #DBEAFE; }
   </section>
 
   <!-- ================= TECH ARTICLES & INSIGHTS SECTION ================= -->
-  <section id="articles">
+  <section id="articles" data-page="articles">
     <div class="container">
       <div class="section-header">
         <h2 data-i18n="art_heading">مقالات وتجارب فريق AXIOUX</h2>
@@ -4548,7 +4673,7 @@ body.ivory-mode .tag-launch { color: #1D4ED8; background: #DBEAFE; }
   </section>
 
   <!-- ================= COURSES & TRAINING SECTION ================= -->
-  <section id="courses">
+  <section id="courses" data-page="projects">
     <div class="container">
       <div id="coursesDynamicContainer">
         <div class="coming-soon-banner">
@@ -4567,7 +4692,7 @@ body.ivory-mode .tag-launch { color: #1D4ED8; background: #DBEAFE; }
 
   <!-- ================= TEAM & LEADERSHIP ================= -->
   <!-- ================= BUILD IN PUBLIC / CHANGELOG ================= -->
-  <section id="build-log" class="build-log-section" aria-labelledby="buildLogTitle">
+  <section id="build-log" data-page="home" class="build-log-section" aria-labelledby="buildLogTitle">
     <div class="container">
       <div class="section-header">
         <div class="build-live-pill">
@@ -4615,7 +4740,7 @@ body.ivory-mode .tag-launch { color: #1D4ED8; background: #DBEAFE; }
     </div>
   </section>
 
-  <section id="team">
+  <section id="team" data-page="team">
     <div class="container">
             <div class="section-header">
         <h2 data-i18n="team_heading">قيادة وفريق AXIOUX (١٠ أعضاء)</h2>
@@ -4766,7 +4891,7 @@ body.ivory-mode .tag-launch { color: #1D4ED8; background: #DBEAFE; }
   </section>
 
   <!-- ================= CONTACT SECTION ================= -->
-  <section id="contact">
+  <section id="contact" data-page="contact">
     <div class="container">
       <div class="section-header">
         <h2 data-i18n="contact_heading">تواصل معنا: لتنفيذ مشروع، طرح فكرة، أو شراكة تقنية</h2>
@@ -5194,7 +5319,8 @@ body.ivory-mode .tag-launch { color: #1D4ED8; background: #DBEAFE; }
       skip_to_content: 'تخطي إلى المحتوى الرئيسي',
       btn_skip_splash: 'تخطي الموشن',
       splash_sub: 'الجدارة مش ادّعاء، بتنبني بالشغل.',
-      nav_projects: 'مسار المشاريع',
+      nav_home: 'الرئيسية',
+      nav_projects: 'المشاريع',
       nav_articles: 'المقالات التقنية',
       nav_courses: 'الكورسات',
       nav_team: 'الفريق',
@@ -7016,8 +7142,134 @@ body.ivory-mode .tag-launch { color: #1D4ED8; background: #DBEAFE; }
     });
   })();
 
+
+  // V14: Multi-Page SPA Router (Home, Projects, Articles, Team, Contact)
+  (function initMultiPageRouter() {
+    const VALID_PAGES = ['home', 'projects', 'articles', 'team', 'contact'];
+    const HASH_TO_PAGE = {
+      '': 'home',
+      'top': 'home',
+      'home': 'home',
+      'early-access': 'home',
+      'atmindSandbox': 'home',
+      'build-log': 'home',
+      'projects': 'projects',
+      'courses': 'projects',
+      'articles': 'articles',
+      'team': 'team',
+      'contact': 'contact'
+    };
+
+    function switchPage(page, scrollTargetId, pushHash) {
+      if (!VALID_PAGES.includes(page)) page = 'home';
+
+      document.querySelectorAll('section[data-page]').forEach(sec => {
+        sec.classList.toggle('page-active', sec.getAttribute('data-page') === page);
+      });
+
+      document.querySelectorAll('[data-page-target]').forEach(el => {
+        const isActive = el.getAttribute('data-page-target') === page;
+        el.classList.toggle('active', isActive);
+        if (isActive) el.setAttribute('aria-current', 'page');
+        else el.removeAttribute('aria-current');
+      });
+
+      if (pushHash) {
+        const targetHash = '#' + (scrollTargetId || page);
+        if (window.location.hash !== targetHash) {
+          try { history.pushState(null, '', targetHash); } catch (e) {}
+        }
+      }
+
+      if (scrollTargetId && scrollTargetId !== page && scrollTargetId !== 'top') {
+        const targetEl = document.getElementById(scrollTargetId);
+        if (targetEl) {
+          setTimeout(() => targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' }), 40);
+        } else {
+          window.scrollTo({ top: 0, behavior: 'instant' });
+        }
+      } else {
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+
+      // Re-align curved SVG project lines whenever Projects page becomes visible
+      if (page === 'projects' && typeof alignProjectsCurve === 'function') {
+        requestAnimationFrame(() => {
+          alignProjectsCurve();
+          setTimeout(alignProjectsCurve, 120);
+          setTimeout(alignProjectsCurve, 350);
+        });
+      }
+    }
+
+    // Expose globally so Command Palette & preselect-contact buttons can switch pages cleanly
+    window.axiouxSwitchPage = switchPage;
+
+    // Intercept all internal #hash anchor clicks
+    document.addEventListener('click', (e) => {
+      const link = e.target.closest('a[href^="#"]');
+      if (!link) return;
+      const rawHash = (link.getAttribute('href') || '').replace(/^#/, '');
+      const targetPage = link.getAttribute('data-page-target') || HASH_TO_PAGE[rawHash];
+      if (!targetPage) return;
+      e.preventDefault();
+      switchPage(targetPage, (rawHash && rawHash !== targetPage && rawHash !== 'top') ? rawHash : null, true);
+    });
+
+    // Also switch to Contact page whenever a "register interest / become a trainer" button is clicked
+    document.querySelectorAll('.preselect-contact-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchPage('contact', null, true));
+    });
+
+    // Patch Command Palette items so jumping to any section or member switches to its page first
+    const origScrollIntoView = Element.prototype.scrollIntoView;
+    Element.prototype.scrollIntoView = function(arg) {
+      const sec = this.closest ? this.closest('section[data-page]') : null;
+      if (sec && !sec.classList.contains('page-active')) {
+        switchPage(sec.getAttribute('data-page'), null, true);
+      }
+      return origScrollIntoView.call(this, arg);
+    };
+
+    window.addEventListener('hashchange', () => {
+      const h = (window.location.hash || '').replace(/^#/, '');
+      const p = HASH_TO_PAGE[h] || 'home';
+      switchPage(p, (h && h !== p && h !== 'top') ? h : null, false);
+    });
+
+    // Initial route on load
+    const initHash = (window.location.hash || '').replace(/^#/, '');
+    const initPage = HASH_TO_PAGE[initHash] || 'home';
+    switchPage(initPage, (initHash && initHash !== initPage && initHash !== 'top') ? initHash : null, false);
+  })();
+
 })();
 
 </script>
+
+<!-- ================= MOBILE BOTTOM NAVIGATION BAR (NO HAMBURGER MENU) ================= -->
+<nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="التنقل السريع على الجوال">
+  <a href="#home" class="mbn-item active" data-page-target="home">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"/></svg>
+    <span data-i18n="nav_home">الرئيسية</span>
+  </a>
+  <a href="#projects" class="mbn-item" data-page-target="projects">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+    <span data-i18n="nav_projects">المشاريع</span>
+  </a>
+  <a href="#articles" class="mbn-item" data-page-target="articles">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+    <span data-i18n="nav_articles">المقالات</span>
+  </a>
+  <a href="#team" class="mbn-item" data-page-target="team">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+    <span data-i18n="nav_team">الفريق</span>
+  </a>
+  <a href="#contact" class="mbn-item" data-page-target="contact">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+    <span data-i18n="nav_contact">تواصل</span>
+  </a>
+</nav>
+
 </body>
 </html>
