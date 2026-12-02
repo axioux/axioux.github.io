@@ -7,6 +7,10 @@
 <meta name="description" id="metaDescription" content="AXIOUX مجتمع وفريق تقني يبني منصات الذكاء الاصطناعي والأنظمة السحابية، ويوثّق المعرفة الهندسية — لأن الجدارة بتنبني بالشغل.">
 <meta name="theme-color" content="#070B14">
 <link rel="canonical" id="canonicalLink" href="https://axioux.github.io/">
+<link rel="alternate" hreflang="en" href="https://axioux.github.io/en/">
+
+
+
 <!-- Open Graph / Social Sharing -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AXIOUX">
@@ -48,7 +52,229 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-<noscript><style>#introSplash { display: none !important; }</style></noscript>
+<noscript><style>#introSplash { display: none !important; }
+/* === V13.1 POLISH: LOGO PROPORTIONS, CIRCULAR TOGGLES, FOOTER ICON-ONLY SOCIALS, AT-MIND LTR === */
+.brand-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  direction: ltr !important;
+  text-align: left !important;
+}
+.brand-emblem-mini {
+  width: 42px !important;
+  height: 42px !important;
+  border-radius: 12px !important;
+  flex-shrink: 0 !important;
+}
+.brand-emblem-mini svg {
+  width: 28px !important;
+  height: 28px !important;
+}
+.brand-text-wrap,
+.site-footer .brand-text {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  line-height: 1 !important;
+}
+.brand-wordmark,
+.site-footer .brand-name {
+  font-family: var(--serif) !important;
+  font-size: 1.72rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.16em !important;
+  line-height: 1 !important;
+  color: var(--text-main) !important;
+  display: block !important;
+}
+.brand-sub,
+.site-footer .brand-sub {
+  font-family: var(--latin) !important;
+  font-size: 0.50rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.135em !important;
+  color: var(--text-muted) !important;
+  margin-top: 4px !important;
+  display: block !important;
+  white-space: nowrap !important;
+}
+.site-footer .brand-link {
+  gap: 14px !important;
+  justify-content: center !important;
+}
+.site-footer .brand-emblem-mini {
+  width: 48px !important;
+  height: 48px !important;
+  border-radius: 14px !important;
+}
+.site-footer .brand-emblem-mini svg {
+  width: 32px !important;
+  height: 32px !important;
+}
+.site-footer .brand-wordmark,
+.site-footer .brand-name {
+  font-size: 1.92rem !important;
+  letter-spacing: 0.16em !important;
+}
+.site-footer .brand-sub {
+  font-size: 0.55rem !important;
+  letter-spacing: 0.145em !important;
+  margin-top: 5px !important;
+}
+
+/* Compact Circular Lang & Theme Toggles */
+.lang-btn,
+.mode-btn {
+  width: 40px !important;
+  height: 40px !important;
+  min-width: 40px !important;
+  min-height: 40px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: rgba(30, 41, 59, 0.72) !important;
+  border: 1px solid rgba(148, 163, 184, 0.24) !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18) !important;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease !important;
+}
+.lang-btn {
+  font-family: var(--latin) !important;
+  font-size: 0.80rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.03em !important;
+  color: #38BDF8 !important;
+}
+.mode-btn svg {
+  width: 20px !important;
+  height: 20px !important;
+  display: block !important;
+}
+.lang-btn:hover,
+.mode-btn:hover {
+  transform: translateY(-2px) !important;
+  border-color: rgba(56, 189, 248, 0.6) !important;
+}
+body.ivory-mode .lang-btn,
+body.ivory-mode .mode-btn {
+  background: #F8FAFC !important;
+  border: 1px solid rgba(15, 23, 42, 0.14) !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06) !important;
+}
+body.ivory-mode .lang-btn {
+  color: #0EA5E9 !important;
+}
+
+/* Footer Circular Icon-Only Social Buttons */
+.footer-social-row {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 14px !important;
+  margin-top: 2px !important;
+}
+.footer-social-row .social-icon-btn {
+  width: 46px !important;
+  height: 46px !important;
+  min-width: 46px !important;
+  min-height: 46px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: rgba(30, 41, 59, 0.72) !important;
+  border: 1px solid rgba(148, 163, 184, 0.20) !important;
+  color: #F8FAFC !important;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, color 0.2s ease !important;
+}
+.footer-social-row .social-icon-btn svg {
+  width: 20px !important;
+  height: 20px !important;
+  margin: 0 !important;
+  display: block !important;
+}
+.footer-social-row .social-icon-btn:hover {
+  transform: translateY(-3px) !important;
+  border-color: #38BDF8 !important;
+  background: rgba(56, 189, 248, 0.16) !important;
+  color: #38BDF8 !important;
+}
+body.ivory-mode .footer-social-row .social-icon-btn {
+  background: #FFFFFF !important;
+  border: 1px solid rgba(15, 23, 42, 0.14) !important;
+  color: #0F172A !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06) !important;
+}
+body.ivory-mode .footer-social-row .social-icon-btn:hover {
+  border-color: #2563EB !important;
+  color: #2563EB !important;
+  background: rgba(37, 99, 235, 0.06) !important;
+}
+
+/* AT-Mind Sandbox Strict LTR + Razor-Sharp Alignment */
+.atmind-sandbox {
+  direction: ltr !important;
+  text-align: left !important;
+  font-family: var(--latin) !important;
+}
+.atmind-sandbox .atmind-pane-head,
+.atmind-sandbox .atmind-score-row,
+.atmind-sandbox .atmind-score-meta,
+.atmind-sandbox .atmind-hint-box,
+.atmind-sandbox .atmind-guard-box,
+.atmind-sandbox .atmind-sb-actions {
+  direction: ltr !important;
+  text-align: left !important;
+}
+.atmind-sandbox .atmind-checks {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 14px 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+  direction: ltr !important;
+  text-align: left !important;
+}
+.atmind-sandbox .atmind-checks li {
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  gap: 10px !important;
+  text-align: left !important;
+  line-height: 1.5 !important;
+  font-size: 0.87rem !important;
+}
+.atmind-sandbox .atmind-check-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 20px !important;
+  min-width: 20px !important;
+  height: 20px !important;
+  margin-top: 1px !important;
+  font-size: 0.92rem !important;
+  font-weight: 800 !important;
+  flex-shrink: 0 !important;
+}
+.atmind-sandbox .atmind-check-text {
+  flex: 1 !important;
+  text-align: left !important;
+}
+
+@media (max-width: 640px) {
+  .brand-wordmark { font-size: 1.38rem !important; letter-spacing: 0.14em !important; }
+  .brand-sub { font-size: 0.42rem !important; letter-spacing: 0.11em !important; }
+  .brand-emblem-mini { width: 36px !important; height: 36px !important; }
+  .brand-emblem-mini svg { width: 24px !important; height: 24px !important; }
+}
+
+</style></noscript>
 <style>
 /* AXIOUX Complete Production Stylesheet (Restored Base + Extensions) */
 :root {
@@ -3907,134 +4133,291 @@ body.ivory-mode .tag-launch { color: #1D4ED8; background: #DBEAFE; }
   }
 }
 
+</style>
 
-/* =========================================================================
-   V14: MULTI-PAGE SPA VIEWS + ALWAYS-VISIBLE MOBILE BOTTOM NAV (NO HAMBURGER)
-   ========================================================================= */
-section[data-page] {
-  display: none !important;
-  animation: pageViewFade 0.28s ease both;
-}
-section[data-page].page-active {
-  display: block !important;
-}
-section.hero[data-page].page-active {
-  display: flex !important;
-}
-@keyframes pageViewFade {
-  from { opacity: 0; transform: translateY(8px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
+<style id="v13-final-polish">
+  .site-header .brand-link,
+  .site-footer .brand-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    direction: ltr !important;
+    text-align: left !important;
+  }
+  .site-header .brand-emblem-mini {
+    width: 44px !important;
+    height: 44px !important;
+    border-radius: 12px !important;
+    flex-shrink: 0 !important;
+  }
+  .site-header .brand-emblem-mini svg {
+    width: 28px !important;
+    height: 28px !important;
+  }
+  .site-header .brand-text-wrap,
+  .site-footer .brand-text-wrap {
+    display: inline-flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+    gap: 3px !important;
+  }
+  .site-header .brand-wordmark {
+    font-family: var(--serif) !important;
+    font-size: 1.9rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.16em !important;
+    line-height: 0.95 !important;
+    color: var(--text-main) !important;
+    width: auto !important;
+  }
+  .site-header .brand-sub {
+    font-family: var(--latin) !important;
+    font-size: 0.46rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.105em !important;
+    line-height: 1 !important;
+    color: var(--text-muted) !important;
+    margin-top: 2px !important;
+    white-space: nowrap !important;
+    width: auto !important;
+  }
+  .site-footer .brand-emblem-mini {
+    width: 50px !important;
+    height: 50px !important;
+    border-radius: 14px !important;
+    flex-shrink: 0 !important;
+  }
+  .site-footer .brand-emblem-mini svg {
+    width: 32px !important;
+    height: 32px !important;
+  }
+  .site-footer .brand-wordmark {
+    font-family: var(--serif) !important;
+    font-size: 2.15rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.16em !important;
+    line-height: 0.95 !important;
+    color: var(--text-main) !important;
+    width: auto !important;
+  }
+  .site-footer .brand-sub {
+    font-family: var(--latin) !important;
+    font-size: 0.52rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.115em !important;
+    line-height: 1 !important;
+    color: var(--text-muted) !important;
+    margin-top: 3px !important;
+    white-space: nowrap !important;
+    width: auto !important;
+  }
+  .mode-btn svg {
+    width: 20px !important;
+    height: 20px !important;
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+  @media (max-width: 640px) {
+    .site-header .brand-wordmark { font-size: 1.48rem !important; letter-spacing: 0.13em !important; }
+    .site-header .brand-sub { font-size: 0.37rem !important; letter-spacing: 0.08em !important; }
+    .site-header .brand-emblem-mini { width: 36px !important; height: 36px !important; }
+  }
+</style>
 
-/* Give non-home pages clean top clearance below fixed header */
-section[data-page="projects"]:first-of-type,
-section#projects[data-page="projects"],
-section#articles[data-page="articles"],
-section#team[data-page="team"],
-section#contact[data-page="contact"] {
-  padding-top: 124px !important;
-  min-height: 70vh;
-}
 
-/* Desktop Nav Active Pill */
-.nav-links a.active {
-  color: #38BDF8 !important;
-  background: rgba(56, 189, 248, 0.12);
-  padding: 6px 12px;
-  border-radius: 8px;
-}
-body.ivory-mode .nav-links a.active {
-  color: #1D4ED8 !important;
-  background: rgba(37, 99, 235, 0.1);
-}
-.nav-links a {
-  padding: 6px 10px;
-  border-radius: 8px;
-  transition: color 0.18s ease, background 0.18s ease;
-}
-
-/* Desktop: Hide Mobile Bottom Nav */
-.mobile-bottom-nav {
-  display: none !important;
-}
-
-/* Mobile / Tablet (<= 960px): Hide top nav-links completely (NO hamburger), show always-visible Bottom Nav Bar */
-@media (max-width: 960px) {
-  #mainNav,
-  .nav-links,
-  #mobileMenuBtn,
-  .nav-toggle {
+<style id="v13-2-bilingual-nogrid">
+  /* Remove grid squares background everywhere (Dark & Light modes) */
+  body,
+  body::before,
+  body::after,
+  body.ivory-mode,
+  body.ivory-mode::before,
+  body.ivory-mode::after,
+  .hero,
+  .hero::before,
+  .hero::after,
+  .site-footer,
+  .site-footer::before,
+  .projects-section,
+  .projects-section::before,
+  .bg-grid,
+  .grid-overlay,
+  .blueprint-grid {
+    background-image: none !important;
+  }
+  .bg-grid,
+  .grid-overlay,
+  .blueprint-grid {
     display: none !important;
   }
-  body {
-    padding-bottom: 76px !important;
-  }
-  .mobile-bottom-nav {
-    display: grid !important;
-    grid-template-columns: repeat(5, 1fr);
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    z-index: 9500;
-    background: rgba(9, 13, 22, 0.96);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border-top: 1px solid rgba(148, 163, 184, 0.18);
-    padding: 6px 4px calc(6px + env(safe-area-inset-bottom, 0px));
-    box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.45);
-  }
-  body.ivory-mode .mobile-bottom-nav {
-    background: rgba(255, 255, 255, 0.97);
-    border-top-color: rgba(15, 23, 42, 0.12);
-    box-shadow: 0 -6px 24px rgba(15, 23, 42, 0.08);
-  }
-  .mbn-item {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 3px;
-    padding: 6px 2px;
-    text-decoration: none;
-    color: #94A3B8;
-    font-size: 0.7rem;
-    font-weight: 700;
-    border-radius: 10px;
-    position: relative;
-    transition: color 0.18s ease, background 0.18s ease;
-  }
-  body.ivory-mode .mbn-item {
-    color: #64748B;
-  }
-  .mbn-item svg {
-    width: 20px;
-    height: 20px;
-    flex-shrink: 0;
-  }
-  .mbn-item.active {
-    color: #38BDF8;
-    background: rgba(56, 189, 248, 0.1);
-  }
-  body.ivory-mode .mbn-item.active {
-    color: #2563EB;
-    background: rgba(37, 99, 235, 0.08);
-  }
-  .mbn-item.active::before {
-    content: "";
-    position: absolute;
-    top: -6px;
-    width: 24px;
-    height: 3px;
-    border-radius: 0 0 4px 4px;
-    background: #38BDF8;
-  }
-  body.ivory-mode .mbn-item.active::before {
-    background: #2563EB;
-  }
-}
 
+  /* AT-Mind Sandbox: Follow page language cleanly (RTL in Arabic, LTR in English) while keeping code editor LTR */
+  html[dir="rtl"] .atmind-sandbox,
+  html[dir="rtl"] .atmind-sandbox .atmind-pane-head,
+  html[dir="rtl"] .atmind-sandbox .atmind-score-row,
+  html[dir="rtl"] .atmind-sandbox .atmind-score-meta,
+  html[dir="rtl"] .atmind-sandbox .atmind-hint-box,
+  html[dir="rtl"] .atmind-sandbox .atmind-guard-box,
+  html[dir="rtl"] .atmind-sandbox .atmind-sb-actions,
+  html[dir="rtl"] .atmind-sandbox .atmind-checks,
+  html[dir="rtl"] .atmind-sandbox .atmind-checks li,
+  html[dir="rtl"] .atmind-sandbox .atmind-check-text {
+    direction: rtl !important;
+    text-align: right !important;
+    font-family: var(--arabic-body) !important;
+  }
+  html[dir="ltr"] .atmind-sandbox,
+  html[dir="ltr"] .atmind-sandbox .atmind-pane-head,
+  html[dir="ltr"] .atmind-sandbox .atmind-score-row,
+  html[dir="ltr"] .atmind-sandbox .atmind-score-meta,
+  html[dir="ltr"] .atmind-sandbox .atmind-hint-box,
+  html[dir="ltr"] .atmind-sandbox .atmind-guard-box,
+  html[dir="ltr"] .atmind-sandbox .atmind-sb-actions,
+  html[dir="ltr"] .atmind-sandbox .atmind-checks,
+  html[dir="ltr"] .atmind-sandbox .atmind-checks li,
+  html[dir="ltr"] .atmind-sandbox .atmind-check-text {
+    direction: ltr !important;
+    text-align: left !important;
+    font-family: var(--latin) !important;
+  }
+  .atmind-sandbox .atmind-code-stage,
+  .atmind-sandbox #sbFileLabel,
+  .atmind-sandbox .atmind-sb-tabs,
+  .atmind-sandbox .atmind-ring-val {
+    direction: ltr !important;
+    text-align: left !important;
+  }
+  .atmind-sandbox .atmind-ring-val {
+    text-align: center !important;
+  }
 </style>
+
+
+<style id="v13-3-header-fit">
+  .site-header .container.nav-inner {
+    width: 100% !important;
+    max-width: 1240px !important;
+    padding-inline: 18px !important;
+    gap: 12px !important;
+    box-sizing: border-box !important;
+    overflow: visible !important;
+  }
+  .site-header .brand-link {
+    flex-shrink: 0 !important;
+    gap: 10px !important;
+  }
+  .site-header .brand-emblem-mini {
+    width: 38px !important;
+    height: 38px !important;
+    border-radius: 10px !important;
+  }
+  .site-header .brand-emblem-mini svg {
+    width: 24px !important;
+    height: 24px !important;
+  }
+  .site-header .brand-wordmark {
+    font-size: 1.58rem !important;
+    letter-spacing: 0.14em !important;
+  }
+  .site-header .brand-sub {
+    font-size: 0.40rem !important;
+    letter-spacing: 0.085em !important;
+  }
+  .site-header .nav-links {
+    gap: 16px !important;
+    flex-shrink: 1 !important;
+    min-width: 0 !important;
+  }
+  .site-header .nav-link {
+    font-size: 0.86rem !important;
+    white-space: nowrap !important;
+  }
+  .site-header .nav-actions {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    flex-shrink: 0 !important;
+  }
+  .site-header .lang-btn,
+  .site-header .mode-btn {
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    min-height: 38px !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+  }
+  .site-header .mode-btn svg {
+    width: 19px !important;
+    height: 19px !important;
+    min-width: 19px !important;
+    min-height: 19px !important;
+    flex-shrink: 0 !important;
+  }
+  @media (max-width: 1080px) {
+    .site-header .nav-links {
+      display: none !important;
+    }
+    .site-header .nav-links.open {
+      display: flex !important;
+    }
+    .site-header .nav-toggle {
+      display: inline-flex !important;
+      width: 38px !important;
+      height: 38px !important;
+      min-width: 38px !important;
+      min-height: 38px !important;
+      padding: 0 !important;
+      border-radius: 50% !important;
+    }
+  }
+</style>
+
+
+<style id="v13-4-flush-lockup">
+  .site-header .brand-text-wrap,
+  .site-footer .brand-text-wrap {
+    display: inline-grid !important;
+    grid-template-columns: max-content !important;
+    align-items: stretch !important;
+    justify-items: stretch !important;
+    gap: 4px !important;
+    direction: ltr !important;
+  }
+  .site-header .brand-wordmark,
+  .site-footer .brand-wordmark {
+    display: block !important;
+    white-space: nowrap !important;
+    width: max-content !important;
+    padding-right: 0 !important;
+    margin-right: -0.14em !important;
+  }
+  .site-footer .brand-wordmark {
+    margin-right: -0.16em !important;
+  }
+  .site-header .brand-sub,
+  .site-footer .brand-sub {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    white-space: nowrap !important;
+    letter-spacing: 0.05em !important;
+    margin-top: 2px !important;
+    padding: 0 !important;
+  }
+  .site-header .brand-sub span,
+  .site-footer .brand-sub span {
+    display: inline-block !important;
+  }
+  .site-header .brand-sub span:last-child,
+  .site-footer .brand-sub span:last-child {
+    margin-right: -0.05em !important;
+  }
+</style>
+
 </head>
 <body>
 <a href="#top" class="skip-link" data-i18n="skip_to_content">تخطي إلى المحتوى الرئيسي</a>
@@ -4109,29 +4492,31 @@ body.ivory-mode .nav-links a.active {
       </div>
       <div class="brand-text-wrap">
         <span class="brand-wordmark">AXIOUX</span>
-        <span class="brand-sub">THE ART OF BEING WORTHY</span>
+        <span class="brand-sub" aria-label="THE ART OF BEING WORTHY"><span>THE</span><span>ART</span><span>OF</span><span>BEING</span><span>WORTHY</span></span>
       </div>
     </a>
 
-          <nav class="nav-links" id="mainNav" aria-label="التنقل الرئيسي">
-        <a href="#home" class="nav-link active" data-page-target="home" data-i18n="nav_home">الرئيسية</a>
-        <a href="#projects" class="nav-link" data-page-target="projects" data-i18n="nav_projects">المشاريع</a>
-        <a href="#articles" class="nav-link" data-page-target="articles" data-i18n="nav_articles">المقالات</a>
-        <a href="#team" class="nav-link" data-page-target="team" data-i18n="nav_team">الفريق</a>
-        <a href="#contact" class="nav-link" data-page-target="contact" data-i18n="nav_contact">تواصل معنا</a>
-      </nav>
+    <nav class="nav-links" id="mainNav">
+      <a href="#projects" class="nav-link" data-i18n="nav_projects">مسار المشاريع</a>
+      <a href="#articles" class="nav-link" data-i18n="nav_articles">المقالات التقنية</a>
+      <a href="#courses" class="nav-link" data-i18n="nav_courses">الكورسات</a>
+      <a href="#team" class="nav-link" data-i18n="nav_team">الفريق</a>
+      <a href="#contact" class="nav-link" data-i18n="nav_contact">تواصل معنا</a>
+      <a href="#team" class="nav-link" data-i18n="nav_about">من نحن</a>
+    </nav>
 
     <div class="nav-actions">
       <button type="button" class="cmd-trigger-btn" id="cmdPaletteTrigger" aria-label="بحث سريع (Ctrl+K)" title="Ctrl+K"><span data-i18n="cmd_btn_lbl">بحث</span><kbd dir="ltr">Ctrl K</kbd></button>
         <button type="button" class="lang-btn" id="langToggleBtn" aria-label="التبديل إلى اللغة الإنجليزية">EN</button>
-      <button type="button" class="mode-btn" id="themeToggleBtn" data-i18n="btn_ivory_mode">الوضع الفاتح</button>
-      </div>
+      <button type="button" class="mode-btn" id="themeToggleBtn" aria-label="تبديل وضع الإضاءة" title="Toggle theme"><svg viewBox="0 0 24 24" fill="#38BDF8" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button type="button" class="nav-toggle" id="mobileMenuBtn" aria-label="القائمة" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
   </div>
 </header>
 
 <!-- ================= SPACIOUS INTERACTIVE HERO SECTION ================= -->
 <main id="top">
-  <section class="hero" data-page="home">
+  <section class="hero">
     <div class="container hero-content">
       <div class="hero-pill">AI &amp; CLOUD INNOVATION HOMEPAGE</div>
 
@@ -4145,8 +4530,10 @@ body.ivory-mode .nav-links a.active {
         </defs>
         <path d="M140 88 Q380 10 620 88" fill="none" stroke="url(#ax-blue)" stroke-width="2.2" opacity="0.85"/>
         <path d="M380 6 L386 40 L416 46 L386 52 L380 86 L374 52 L344 46 L374 40 Z" fill="#60A5FA"/>
-        <text x="380" y="158" text-anchor="middle" fill="currentColor" font-family="'Cormorant Garamond', Georgia, serif" font-size="102" font-weight="700" letter-spacing="14">AXIOUX</text>
-        <path d="M405 106 L408 120 L420 123 L408 126 L405 140 L402 126 L390 123 L402 120 Z" fill="#3B82F6"/>
+        <text id="heroWordmarkText" x="380" y="158" text-anchor="middle" fill="currentColor" font-family="'Cormorant Garamond', Georgia, serif" font-size="102" font-weight="700" letter-spacing="14">AXIOUX</text>
+        <g id="heroOStarGroup" transform="translate(405, 123)">
+          <path d="M0 -15 L3 -3 L15 0 L3 3 L0 15 L-3 3 L-15 0 L-3 -3 Z" fill="#3B82F6"/>
+        </g>
       </svg>
 
       <div class="hero-slogan-en">THE ART OF BEING WORTHY</div>
@@ -4180,7 +4567,7 @@ body.ivory-mode .nav-links a.active {
   </section>
 
   <!-- ================= AT-MIND EARLY ACCESS ================= -->
-  <section id="early-access" data-page="home" class="early-access-section" aria-labelledby="eaTitle">
+  <section id="early-access" class="early-access-section" aria-labelledby="eaTitle">
     <div class="container">
       <!-- LIVE AT-MIND INTERACTIVE SANDBOX -->
       <div class="atmind-sandbox" id="atmindSandbox" aria-label="AT-Mind Interactive Demo">
@@ -4202,7 +4589,7 @@ body.ivory-mode .nav-links a.active {
           <div class="atmind-sb-pane atmind-sb-input">
             <div class="atmind-pane-head">
               <span id="sbFileLabel" dir="ltr">factorial_lab03.py</span>
-              <span class="atmind-rubric-tag" id="sbTaLabel">المعيد: خوارزميات</span>
+              <span class="atmind-rubric-tag" id="sbTaLabel">TA Persona: Algorithms (Python)</span>
             </div>
             <div id="sbCodeStage" class="atmind-code-stage" dir="ltr"></div>
             <div class="atmind-sb-actions">
@@ -4227,8 +4614,8 @@ body.ivory-mode .nav-links a.active {
                   <div class="atmind-ring-val" id="sbScoreVal" dir="ltr">8.0<span>/10</span></div>
                 </div>
                 <div class="atmind-score-meta">
-                  <strong id="sbScoreSummary">تحتاج تعديلين منطقيين للوصول إلى 10/10</strong>
-                  <p id="sbScoreNote">سياسة AT-Mind: توجيه ذكي بدون إعطاء الحل الجاهز.</p>
+                  <strong id="sbScoreSummary">2 logic fixes needed to reach 10/10</strong>
+                  <p id="sbScoreNote">AT-Mind Policy: Strict mentor guidance, never spoon-feeding.</p>
                 </div>
               </div>
               <ul class="atmind-checks" id="sbChecksList"></ul>
@@ -4259,7 +4646,7 @@ body.ivory-mode .nav-links a.active {
   </section>
 
   <!-- ================= CURVED SCROLL PATH PROJECTS SECTION ================= -->
-  <section id="projects" data-page="projects">
+  <section id="projects">
     <div class="container">
       <div class="section-header">
         <h2 data-i18n="proj_heading">المشاريع القادمة والحالية على مسار الابتكار</h2>
@@ -4285,7 +4672,7 @@ body.ivory-mode .nav-links a.active {
           <div class="drawer-grid">
             <div class="form-field">
               <label for="projTitle" data-i18n="lbl_proj_title">اسم المشروع</label>
-              <input id="projTitle" type="text" required placeholder="مثال: منصة التعلم الذكي...">
+              <input id="projTitle" type="text" required placeholder="مثال: منصة التعلم الذكي..." data-i18n-placeholder="ph_proj_title">
             </div>
             <div class="form-field">
               <label for="projType" data-i18n="lbl_proj_type">حالة المشروع</label>
@@ -4296,7 +4683,7 @@ body.ivory-mode .nav-links a.active {
             </div>
             <div class="form-field">
               <label for="projStatus" data-i18n="lbl_proj_status">التصنيف التقني</label>
-              <input id="projStatus" type="text" required placeholder="مثال: ذكاء اصطناعي (AI)">
+              <input id="projStatus" type="text" required placeholder="مثال: ذكاء اصطناعي (AI)" data-i18n-placeholder="ph_proj_status">
             </div>
             <div class="form-field">
               <label for="projTags" data-i18n="lbl_proj_tags">التقنيات (مفصولة بفاصلة)</label>
@@ -4305,7 +4692,7 @@ body.ivory-mode .nav-links a.active {
           </div>
           <div class="form-field">
             <label for="projDesc" data-i18n="lbl_proj_desc">نبذة قصيرة</label>
-            <textarea id="projDesc" rows="2" required placeholder="نبذة مختصرة جداً عن المشروع..."></textarea>
+            <textarea id="projDesc" rows="2" required placeholder="نبذة مختصرة جداً عن المشروع..." data-i18n-placeholder="ph_proj_desc"></textarea>
           </div>
           <div style="display: flex; gap: 10px;">
             <button type="submit" class="btn btn-primary" data-i18n="btn_save_proj">حفظ وإضافة</button>
@@ -4550,7 +4937,7 @@ body.ivory-mode .nav-links a.active {
   </section>
 
   <!-- ================= TECH ARTICLES & INSIGHTS SECTION ================= -->
-  <section id="articles" data-page="articles">
+  <section id="articles">
     <div class="container">
       <div class="section-header">
         <h2 data-i18n="art_heading">مقالات وتجارب فريق AXIOUX</h2>
@@ -4574,7 +4961,7 @@ body.ivory-mode .nav-links a.active {
           <div class="drawer-grid">
             <div class="form-field">
               <label for="artTitle" data-i18n="lbl_art_title">عنوان المقال</label>
-              <input id="artTitle" type="text" required placeholder="عنوان المقال...">
+              <input id="artTitle" type="text" required placeholder="عنوان المقال..." data-i18n-placeholder="ph_art_title">
             </div>
             <div class="form-field">
               <label for="artCategory" data-i18n="lbl_art_cat">تصنيف المقال</label>
@@ -4586,20 +4973,20 @@ body.ivory-mode .nav-links a.active {
             </div>
             <div class="form-field">
               <label for="artAuthor" data-i18n="lbl_art_author">اسم الكاتب</label>
-              <input id="artAuthor" type="text" required placeholder="اسم العضو...">
+              <input id="artAuthor" type="text" required placeholder="اسم العضو..." data-i18n-placeholder="ph_art_author">
             </div>
             <div class="form-field">
               <label for="artReadTime" data-i18n="lbl_art_time">وقت القراءة</label>
-              <input id="artReadTime" type="text" required placeholder="٤ دقائق قراءة">
+              <input id="artReadTime" type="text" required placeholder="٤ دقائق قراءة" data-i18n-placeholder="ph_art_read">
             </div>
           </div>
           <div class="form-field">
             <label for="artSummary" data-i18n="lbl_art_summary">نبذة مختصرة</label>
-            <textarea id="artSummary" rows="2" required placeholder="ملخص قصير..."></textarea>
+            <textarea id="artSummary" rows="2" required placeholder="ملخص قصير..." data-i18n-placeholder="ph_art_summary"></textarea>
           </div>
           <div class="form-field">
             <label for="artBody" data-i18n="lbl_art_body">النص الكامل للمقال</label>
-            <textarea id="artBody" rows="4" required placeholder="النص الكامل..."></textarea>
+            <textarea id="artBody" rows="4" required placeholder="النص الكامل..." data-i18n-placeholder="ph_art_body"></textarea>
           </div>
           <div style="display: flex; gap: 10px;">
             <button type="submit" class="btn btn-primary" data-i18n="btn_save_article">نشر المقال</button>
@@ -4673,7 +5060,7 @@ body.ivory-mode .nav-links a.active {
   </section>
 
   <!-- ================= COURSES & TRAINING SECTION ================= -->
-  <section id="courses" data-page="projects">
+  <section id="courses">
     <div class="container">
       <div id="coursesDynamicContainer">
         <div class="coming-soon-banner">
@@ -4692,14 +5079,14 @@ body.ivory-mode .nav-links a.active {
 
   <!-- ================= TEAM & LEADERSHIP ================= -->
   <!-- ================= BUILD IN PUBLIC / CHANGELOG ================= -->
-  <section id="build-log" data-page="home" class="build-log-section" aria-labelledby="buildLogTitle">
+  <section id="build-log" class="build-log-section" aria-labelledby="buildLogTitle">
     <div class="container">
       <div class="section-header">
         <div class="build-live-pill">
           <span class="atmind-live-dot" aria-hidden="true"></span>
           <span data-i18n="blog_live_pill">سجل البناء العلني · Build in Public</span>
         </div>
-        <h2 id="buildLogTitle" data-i18n="blog_heading">الجدارة تُبنى بالشغل: أحدث خطوات AXIOUX</h2>
+        <h2 id="buildLogTitle" data-i18n="blog_heading">الجدارة تُبنى بالعمل: أحدث خطوات AXIOUX</h2>
         <p data-i18n="blog_sub">توثيق شفاف ومباشر لتطوّر مشاريعنا وفريقنا خطوة بخطوة.</p>
       </div>
 
@@ -4740,7 +5127,7 @@ body.ivory-mode .nav-links a.active {
     </div>
   </section>
 
-  <section id="team" data-page="team">
+  <section id="team">
     <div class="container">
             <div class="section-header">
         <h2 data-i18n="team_heading">قيادة وفريق AXIOUX (١٠ أعضاء)</h2>
@@ -4891,7 +5278,7 @@ body.ivory-mode .nav-links a.active {
   </section>
 
   <!-- ================= CONTACT SECTION ================= -->
-  <section id="contact" data-page="contact">
+  <section id="contact">
     <div class="container">
       <div class="section-header">
         <h2 data-i18n="contact_heading">تواصل معنا: لتنفيذ مشروع، طرح فكرة، أو شراكة تقنية</h2>
@@ -4905,7 +5292,7 @@ body.ivory-mode .nav-links a.active {
 
             <div class="form-field">
               <label for="senderName" data-i18n="lbl_c_name">الاسم الكامل أو اسم الجهة / المركز</label>
-              <input id="senderName" name="name" type="text" required minlength="2" placeholder="مثال: أ. محمد / مركز تدريب ...">
+              <input id="senderName" name="name" type="text" required minlength="2" placeholder="مثال: أ. محمد / مركز تدريب ..." data-i18n-placeholder="ph_sender_name">
             </div>
             <div class="form-field">
               <label for="senderContact" data-i18n="lbl_c_email">البريد الإلكتروني أو رقم التواصل</label>
@@ -4923,7 +5310,7 @@ body.ivory-mode .nav-links a.active {
             </div>
             <div class="form-field">
               <label for="senderMsg" data-i18n="lbl_c_msg">التفاصيل</label>
-              <textarea id="senderMsg" name="message" rows="4" required minlength="10" placeholder="اكتب لنا تفاصيل المشروع، أو شكل الشراكة المقترح..."></textarea>
+              <textarea id="senderMsg" name="message" rows="4" required minlength="10" placeholder="اكتب لنا تفاصيل المشروع، أو شكل الشراكة المقترح..." data-i18n-placeholder="ph_sender_msg"></textarea>
             </div>
             <button type="submit" class="btn btn-primary" id="contactSubmitBtn" style="width: 100%;" data-i18n="btn_send_msg">إرسال الرسالة</button>
             <p style="font-size: 0.78rem; color: var(--text-muted); margin-top: 8px; text-align: center;" data-i18n="privacy_note">نستخدم بياناتك فقط للرد عليك.</p>
@@ -4941,14 +5328,15 @@ body.ivory-mode .nav-links a.active {
     <div class="footer-unified-stack">
       <a href="#top" class="brand-link">
         <div class="brand-emblem-mini" aria-hidden="true">
-          <svg width="26" height="26" viewBox="0 0 100 100" fill="none">
+          <svg width="32" height="32" viewBox="0 0 100 100" fill="none">
             <path d="M18 22 C38 22, 46 42, 50 50 C46 58, 38 78, 18 78 C32 66, 38 56, 44 50 C38 44, 32 34, 18 22 Z" fill="#F8F7F3"/>
             <path d="M82 22 C62 22, 54 42, 50 50 C54 58, 62 78, 82 78 C68 66, 62 56, 56 50 C62 44, 68 34, 82 22 Z" fill="#3B82F6"/>
+            <path d="M50 8 L53 23 L62 26 L53 29 L50 44 L47 29 L38 26 L47 23 Z" fill="#60A5FA"/>
           </svg>
         </div>
-        <div class="brand-text">
-          <span class="brand-name">AXIOUX</span>
-          <span class="brand-sub">THE ART OF BEING WORTHY</span>
+        <div class="brand-text-wrap">
+          <span class="brand-wordmark">AXIOUX</span>
+          <span class="brand-sub" aria-label="THE ART OF BEING WORTHY"><span>THE</span><span>ART</span><span>OF</span><span>BEING</span><span>WORTHY</span></span>
         </div>
       </a>
 
@@ -5319,8 +5707,7 @@ body.ivory-mode .nav-links a.active {
       skip_to_content: 'تخطي إلى المحتوى الرئيسي',
       btn_skip_splash: 'تخطي الموشن',
       splash_sub: 'الجدارة مش ادّعاء، بتنبني بالشغل.',
-      nav_home: 'الرئيسية',
-      nav_projects: 'المشاريع',
+      nav_projects: 'مسار المشاريع',
       nav_articles: 'المقالات التقنية',
       nav_courses: 'الكورسات',
       nav_team: 'الفريق',
@@ -5493,9 +5880,19 @@ body.ivory-mode .nav-links a.active {
       sb_status_ready: 'جاهز للفحص',
       cmd_btn_lbl: 'بحث',
       cmd_placeholder: 'ابحث عن عضو، مشروع، مقال، أو أمر سريع...',
+      ph_sender_name: 'مثال: أ. محمد / مركز تدريب ...',
+      ph_sender_msg: 'اكتب لنا تفاصيل المشروع، أو شكل الشراكة المقترح...',
+      ph_proj_title: 'مثال: منصة التعلم الذكي...',
+      ph_proj_status: 'مثال: ذكاء اصطناعي (AI)',
+      ph_proj_desc: 'نبذة مختصرة جداً عن المشروع...',
+      ph_art_title: 'عنوان المقال...',
+      ph_art_author: 'اسم العضو...',
+      ph_art_read: '٤ دقائق قراءة',
+      ph_art_summary: 'ملخص قصير...',
+      ph_art_body: 'النص الكامل...',
       cmd_hint_nav: '↑↓ للتنقل · Enter للفتح · Esc للإغلاق',
       blog_live_pill: 'سجل البناء العلني · Build in Public',
-      blog_heading: 'الجدارة تُبنى بالشغل: أحدث خطوات AXIOUX',
+      blog_heading: 'الجدارة تُبنى بالعمل: أحدث خطوات AXIOUX',
       blog_sub: 'توثيق شفاف ومباشر لتطوّر مشاريعنا وفريقنا خطوة بخطوة.',
       cl1_date: 'نوفمبر 2026', cl1_tag: 'منتج حي',
       cl1_title: 'إطلاق محاكاة AT-Mind التفاعلية وتقديم المشروع لـ NextStep AI',
@@ -5542,6 +5939,7 @@ body.ivory-mode .nav-links a.active {
       nav_courses: 'Courses',
       nav_team: 'Team',
       nav_contact: 'Contact Us',
+      nav_about: 'About Us',
       btn_night_mode: 'Dark Mode',
       btn_ivory_mode: 'Light Mode',
       aria_lang_btn: 'Switch language to Arabic',
@@ -5726,7 +6124,40 @@ body.ivory-mode .nav-links a.active {
       c_focus: '<strong>Focus Areas:</strong> Tech Project Development, AI Systems & Cloud Platforms',
       c_motto_lbl: 'Brand Motto:',
       footer_tagline: '— Worthiness is not claimed, it is built through work.',
-      btn_close_modal: '✕ Close'
+      btn_close_modal: '✕ Close',
+      sb_persona_badge: 'TA Persona: Strict Evaluator',
+      sb_eval_btn: 'Evaluate as AT-Mind',
+      sb_guard_btn: 'Try Asking for Solution',
+      sb_eval_title: 'Pre-Submission Evaluation Report',
+      sb_status_ready: 'Ready to Evaluate',
+      cmd_btn_lbl: 'Search',
+      cmd_placeholder: 'Search team member, project, article, or quick action...',
+      ph_sender_name: 'e.g., John Doe / Training Center...',
+      ph_sender_msg: 'Tell us about your project details or proposed partnership...',
+      ph_proj_title: 'e.g., Smart Learning Platform...',
+      ph_proj_status: 'e.g., Artificial Intelligence (AI)',
+      ph_proj_desc: 'A brief overview of the project...',
+      ph_art_title: 'Article title...',
+      ph_art_author: 'Author name...',
+      ph_art_read: '4 min read',
+      ph_art_summary: 'Short summary...',
+      ph_art_body: 'Full article text...',
+      cmd_hint_nav: '↑↓ Navigate · Enter Open · Esc Close',
+      blog_live_pill: 'Build in Public · Engineering Log',
+      blog_heading: 'Worthiness Is Built Through Work: Latest AXIOUX Milestones',
+      blog_sub: 'Transparent, real-time documentation of our projects and team progress step by step.',
+      cl1_date: 'November 2026',
+      cl1_tag: 'Live Product',
+      cl1_title: 'Launched Interactive AT-Mind Sandbox & Submitted to NextStep AI',
+      cl1_desc: 'Added a live pre-submission lab evaluator for Python, C++, and Logisim with a strict mentor policy, and prepared the official project brief.',
+      cl2_date: 'November 2026',
+      cl2_tag: 'Team Growth',
+      cl2_title: 'Completed Our 10-Member Core Engineering Team',
+      cl2_desc: 'Welcomed Mohammed Amer (Web Dev & Vibe Coding) and Rahma Ahmad Al-Amour (Core Programming & C++) to the AXIOUX founding collective.',
+      cl3_date: 'November 2026',
+      cl3_tag: 'Official Launch',
+      cl3_title: 'Launched Official AXIOUX Website & GitHub Organization',
+      cl3_desc: 'Published the bilingual platform on axioux.github.io, established github.com/axioux, and released our first 3 technical articles authored by the team.'
     }
   };
 
@@ -6005,7 +6436,7 @@ body.ivory-mode .nav-links a.active {
 
     const buttonsHtml = channels.map(ch => {
       const aria = currentLang === 'ar' ? ch.ariaAr : ch.ariaEn;
-      return '<a href="' + ch.href + '" class="social-icon-btn" target="_blank" rel="noopener noreferrer" aria-label="' + aria + '">' + ch.icon + '<span>' + ch.label + '</span></a>';
+      return '<a href="' + ch.href + '" class="social-icon-btn" target="_blank" rel="noopener noreferrer" aria-label="' + aria + '" title="' + ch.label + '">' + ch.icon + '</a>';
     }).join('');
 
     if (directRow) directRow.innerHTML = buttonsHtml;
@@ -6310,6 +6741,17 @@ body.ivory-mode .nav-links a.active {
 
   const langToggleBtn = document.getElementById('langToggleBtn');
   const themeToggleBtn = document.getElementById('themeToggleBtn');
+  const THEME_MOON_SVG = '<svg viewBox="0 0 24 24" fill="#38BDF8" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+  const THEME_SUN_SVG = '<svg viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5l1.6 3.2h-3.2L12 1.5zm0 21l-1.6-3.2h3.2L12 22.5zM1.5 12l3.2-1.6v3.2L1.5 12zm21 0l-3.2 1.6v-3.2L22.5 12zM4.6 4.6l3.4 1.1-2.3 2.3-1.1-3.4zm14.8 14.8l-3.4-1.1 2.3-2.3 1.1 3.4zM19.4 4.6l-1.1 3.4-2.3-2.3 3.4-1.1zM4.6 19.4l1.1-3.4 2.3 2.3-3.4 1.1z"/></svg>';
+  function updateThemeToggleIcon() {
+    if (!themeToggleBtn) return;
+    const isIvory = document.body.classList.contains('ivory-mode');
+    const dict = i18n[currentLang];
+    themeToggleBtn.innerHTML = isIvory ? THEME_SUN_SVG : THEME_MOON_SVG;
+    themeToggleBtn.setAttribute('title', isIvory ? dict.btn_night_mode : dict.btn_ivory_mode);
+    themeToggleBtn.setAttribute('aria-label', isIvory ? dict.btn_night_mode : dict.btn_ivory_mode);
+  }
+
   const mobileMenuBtn = document.getElementById('mobileMenuBtn');
   const mainNav = document.getElementById('mainNav');
   const wingsStage = document.getElementById('wingsStage');
@@ -6322,7 +6764,7 @@ body.ivory-mode .nav-links a.active {
     const dict = i18n[lang];
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-    langToggleBtn.textContent = lang === 'ar' ? 'EN' : 'عربي';
+    langToggleBtn.textContent = lang === 'ar' ? 'EN' : 'AR';
     langToggleBtn.setAttribute('aria-label', dict.aria_lang_btn);
     themeToggleBtn.setAttribute('aria-label', dict.aria_theme_btn);
     if (mobileMenuBtn) mobileMenuBtn.setAttribute('aria-label', dict.aria_menu_btn);
@@ -6341,8 +6783,13 @@ body.ivory-mode .nav-links a.active {
       if (dict[key]) el.innerHTML = dict[key];
     });
 
-    const isIvory = document.body.classList.contains('ivory-mode');
-    themeToggleBtn.textContent = isIvory ? dict.btn_night_mode : dict.btn_ivory_mode;
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+      const key = el.getAttribute('data-i18n-placeholder');
+      if (dict[key]) el.setAttribute('placeholder', dict[key]);
+    });
+
+    updateThemeToggleIcon();
+    if (typeof window._refreshAtMindSandbox === 'function') window._refreshAtMindSandbox();
 
     const isMerged = wingsStage.classList.contains('merged');
     equationStatusText.textContent = isMerged ? dict.eq_merged : dict.eq_unmerged;
@@ -6361,9 +6808,7 @@ body.ivory-mode .nav-links a.active {
 
   themeToggleBtn?.addEventListener('click', () => {
     document.body.classList.toggle('ivory-mode');
-    const isIvory = document.body.classList.contains('ivory-mode');
-    const dict = i18n[currentLang];
-    themeToggleBtn.textContent = isIvory ? dict.btn_night_mode : dict.btn_ivory_mode;
+    updateThemeToggleIcon();
   });
 
   mobileMenuBtn?.addEventListener('click', () => {
@@ -6944,10 +7389,9 @@ body.ivory-mode .nav-links a.active {
         scoreSum.textContent = isEn ? p.sumEn : p.sumAr;
         scoreNote.textContent = isEn ? p.noteEn : p.noteAr;
         const list = isEn ? p.checksEn : p.checksAr;
-        checksList.innerHTML = list.map(item =>
-          '<li><span class="' + (item.ok ? 'atmind-check-ok' : 'atmind-check-warn') + '">' +
-          (item.ok ? '✓' : '!') + '</span><span>' + item.t + '</span></li>'
-        ).join('');
+        checksList.innerHTML = (isEn ? p.checksEn : p.checksAr).map(c =>
+        `<li><span class="atmind-check-icon ${c.ok ? 'atmind-check-ok' : 'atmind-check-warn'}">${c.ok ? '✓' : '!'}</span><span class="atmind-check-text">${c.t}</span></li>`
+      ).join('');
         hintBox.innerHTML = isEn ? p.hintEn : p.hintAr;
         statusPill.className = 'atmind-status-pill done';
         statusPill.textContent = isEn ? 'Evaluated' : 'تم التقييم';
@@ -6989,6 +7433,8 @@ body.ivory-mode .nav-links a.active {
     });
 
     renderPreset('python', false);
+  
+    window._refreshAtMindSandbox = () => renderPreset(activePreset, false);
   })();
 
 
@@ -7142,134 +7588,51 @@ body.ivory-mode .nav-links a.active {
     });
   })();
 
-
-  // V14: Multi-Page SPA Router (Home, Projects, Articles, Team, Contact)
-  (function initMultiPageRouter() {
-    const VALID_PAGES = ['home', 'projects', 'articles', 'team', 'contact'];
-    const HASH_TO_PAGE = {
-      '': 'home',
-      'top': 'home',
-      'home': 'home',
-      'early-access': 'home',
-      'atmindSandbox': 'home',
-      'build-log': 'home',
-      'projects': 'projects',
-      'courses': 'projects',
-      'articles': 'articles',
-      'team': 'team',
-      'contact': 'contact'
-    };
-
-    function switchPage(page, scrollTargetId, pushHash) {
-      if (!VALID_PAGES.includes(page)) page = 'home';
-
-      document.querySelectorAll('section[data-page]').forEach(sec => {
-        sec.classList.toggle('page-active', sec.getAttribute('data-page') === page);
-      });
-
-      document.querySelectorAll('[data-page-target]').forEach(el => {
-        const isActive = el.getAttribute('data-page-target') === page;
-        el.classList.toggle('active', isActive);
-        if (isActive) el.setAttribute('aria-current', 'page');
-        else el.removeAttribute('aria-current');
-      });
-
-      if (pushHash) {
-        const targetHash = '#' + (scrollTargetId || page);
-        if (window.location.hash !== targetHash) {
-          try { history.pushState(null, '', targetHash); } catch (e) {}
-        }
-      }
-
-      if (scrollTargetId && scrollTargetId !== page && scrollTargetId !== 'top') {
-        const targetEl = document.getElementById(scrollTargetId);
-        if (targetEl) {
-          setTimeout(() => targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' }), 40);
-        } else {
-          window.scrollTo({ top: 0, behavior: 'instant' });
-        }
-      } else {
-        window.scrollTo({ top: 0, behavior: 'instant' });
-      }
-
-      // Re-align curved SVG project lines whenever Projects page becomes visible
-      if (page === 'projects' && typeof alignProjectsCurve === 'function') {
-        requestAnimationFrame(() => {
-          alignProjectsCurve();
-          setTimeout(alignProjectsCurve, 120);
-          setTimeout(alignProjectsCurve, 350);
-        });
-      }
-    }
-
-    // Expose globally so Command Palette & preselect-contact buttons can switch pages cleanly
-    window.axiouxSwitchPage = switchPage;
-
-    // Intercept all internal #hash anchor clicks
-    document.addEventListener('click', (e) => {
-      const link = e.target.closest('a[href^="#"]');
-      if (!link) return;
-      const rawHash = (link.getAttribute('href') || '').replace(/^#/, '');
-      const targetPage = link.getAttribute('data-page-target') || HASH_TO_PAGE[rawHash];
-      if (!targetPage) return;
-      e.preventDefault();
-      switchPage(targetPage, (rawHash && rawHash !== targetPage && rawHash !== 'top') ? rawHash : null, true);
-    });
-
-    // Also switch to Contact page whenever a "register interest / become a trainer" button is clicked
-    document.querySelectorAll('.preselect-contact-btn').forEach(btn => {
-      btn.addEventListener('click', () => switchPage('contact', null, true));
-    });
-
-    // Patch Command Palette items so jumping to any section or member switches to its page first
-    const origScrollIntoView = Element.prototype.scrollIntoView;
-    Element.prototype.scrollIntoView = function(arg) {
-      const sec = this.closest ? this.closest('section[data-page]') : null;
-      if (sec && !sec.classList.contains('page-active')) {
-        switchPage(sec.getAttribute('data-page'), null, true);
-      }
-      return origScrollIntoView.call(this, arg);
-    };
-
-    window.addEventListener('hashchange', () => {
-      const h = (window.location.hash || '').replace(/^#/, '');
-      const p = HASH_TO_PAGE[h] || 'home';
-      switchPage(p, (h && h !== p && h !== 'top') ? h : null, false);
-    });
-
-    // Initial route on load
-    const initHash = (window.location.hash || '').replace(/^#/, '');
-    const initPage = HASH_TO_PAGE[initHash] || 'home';
-    switchPage(initPage, (initHash && initHash !== initPage && initHash !== 'top') ? initHash : null, false);
-  })();
-
 })();
 
+
+  function centerHeroOStar() {
+    const txt = document.getElementById('heroWordmarkText');
+    const star = document.getElementById('heroOStarGroup');
+    if (!txt || !star || typeof txt.getExtentOfChar !== 'function') return;
+    try {
+      // Index 3 in 'AXIOUX' is 'O'. getExtentOfChar includes trailing letter-spacing (14px) in Chromium/WebKit.
+      const box = txt.getExtentOfChar(3);
+      const ls = parseFloat(txt.getAttribute('letter-spacing')) || 0;
+      if (box && box.width > 0 && box.height > 0) {
+        // Measure true visual glyph width of 'O' without letter-spacing using a temporary tspan/text if possible
+        const svg = txt.ownerSVGElement;
+        let glyphW = Math.max(20, box.width - ls);
+        if (svg) {
+          const probe = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+          probe.setAttribute('font-family', txt.getAttribute('font-family'));
+          probe.setAttribute('font-size', txt.getAttribute('font-size'));
+          probe.setAttribute('font-weight', txt.getAttribute('font-weight'));
+          probe.setAttribute('visibility', 'hidden');
+          probe.textContent = 'O';
+          svg.appendChild(probe);
+          const pb = probe.getBBox();
+          svg.removeChild(probe);
+          if (pb && pb.width > 10 && pb.width < box.width) {
+            glyphW = pb.width;
+          }
+        }
+        const cx = box.x + glyphW * 0.5;
+        // Capital 'O' sits between baseline (y=158) and cap-top (~66% of font-size above baseline)
+        const baselineY = parseFloat(txt.getAttribute('y')) || 158;
+        const fontSize = parseFloat(txt.getAttribute('font-size')) || 102;
+        const cy = baselineY - fontSize * 0.345;
+        star.setAttribute('transform', 'translate(' + cx.toFixed(2) + ', ' + cy.toFixed(2) + ')');
+      }
+    } catch (e) {}
+  }
+  updateThemeToggleIcon();
+  centerHeroOStar();
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(centerHeroOStar);
+  }
+  window.addEventListener('load', centerHeroOStar);
+
 </script>
-
-<!-- ================= MOBILE BOTTOM NAVIGATION BAR (NO HAMBURGER MENU) ================= -->
-<nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="التنقل السريع على الجوال">
-  <a href="#home" class="mbn-item active" data-page-target="home">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"/></svg>
-    <span data-i18n="nav_home">الرئيسية</span>
-  </a>
-  <a href="#projects" class="mbn-item" data-page-target="projects">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
-    <span data-i18n="nav_projects">المشاريع</span>
-  </a>
-  <a href="#articles" class="mbn-item" data-page-target="articles">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-    <span data-i18n="nav_articles">المقالات</span>
-  </a>
-  <a href="#team" class="mbn-item" data-page-target="team">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-    <span data-i18n="nav_team">الفريق</span>
-  </a>
-  <a href="#contact" class="mbn-item" data-page-target="contact">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-    <span data-i18n="nav_contact">تواصل</span>
-  </a>
-</nav>
-
 </body>
 </html>
